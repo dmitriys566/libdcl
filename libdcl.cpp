@@ -2645,6 +2645,7 @@ double_complex_t besselk(double nu, double_complex_t z){
 
 //Spherical Bessel Functions
 double sj(int l,double x){
+    if (x == 0.0) return (l == 0) ? 1.0 : 0.0;
     return sqrt(pi/(2*x))*dbesselj(l+0.5,x);
 }
 double sy(int l,double x){
